@@ -2,7 +2,7 @@
 
 Dishly is a recipe website built with Bootstrap 5 and Sass for the Noroff CSS Frameworks resit. Users can browse recipes, read a full recipe, and manage their own recipes from a profile page.
 
-![Dishly welcome page](img/Screenshot-welcomepage.png)
+![Dishly welcome page](./img/Dishly.png)
 
 ## Pages
 
