@@ -1,5 +1,5 @@
 @use 'variables' as *;
-@use '../node_modules/bootstrap/scss/bootstrap' with (
+@use './node_modules/bootstrap/scss/bootstrap' with (
   $body-bg: $background-color,
   $primary: $primary,
   $secondary: $secondary,
@@ -9,7 +9,7 @@
 );
 
 .hero-section {
-  background-image: url('../img/heroimg.jpg');
+  background-image: url('./img/heroimg.jpg');
   border-radius: 8px;
   background-size: cover;
   background-position: center;
