@@ -32,6 +32,42 @@
         </div>
     </nav>
     <main>
+        <div class="container py-5">
+            <div class="row d-flex justify-content-center">
+                <div class="col col-lg-9 col-xl-8">
+                    <div class="card">
+                        <div class="rounded-top text-white d-flex flex-row"
+                            style="background-color: #3d2f25; height:200px;">
+                            <div class="ms-4 mt-5 d-flex flex-column" style="width: 150px;">
+                                <img src="img/profileAvatar.webp" alt="Generic placeholder image"
+                                    class="img-fluid img-thumbnail mt-4 mb-2" style="width: 150px; z-index: 1">
+                            </div>
+                            <div class="ms-3" style="margin-top: 130px;">
+                                <h3>Jane Smith</h3>
+                                <p>Oslo</p>
+                            </div>
+                            <div class="ms-auto me-4" style="margin-top: 150px;">
+                                <button class="btn bg-secondary text-white">Edit Profile</button>
+                            </div>
+                        </div>
+                        <div class="p-4 text-black">
+                            <div class="d-flex justify-content-end text-center py-1 text-body">
+                            </div>
+                        </div>
+                        <div class="card-body p-4 text-black">
+                            <div class="mb-5  text-body">
+                                <p class="lead fw-normal mb-1">About</p>
+                                <div class="p-4 bg-light">
+                                    <p class="mb-1">Passionate about cooking</p>
+                                    <p class="mb-1">Lives in Oslo</p>
+                                    <p class="mb-0">Enjoys sharing recipes online</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
         <form class="container mt-5">
             <div class="mb-3">
                 <h1 class="m-2">Create a new recipe</h1>
@@ -44,7 +80,7 @@
                     placeholder="Write a brief description of the dish" required></textarea>
                 <textarea class="bg-light form-control m-2" minlength="10"
                     placeholder="Fill in the ingredients here and press Add for each" required></textarea>
-                <button type="button" class="btn btn-secondary m-2">Add Ingredient</button>
+                <button type="button" class="btn bg-secondary text-white m-2">Add Ingredient</button>
                 <ul class="recipe-ingredients mt-2">
                     <li>2 cups cooked chicken</li>
                     <li>1 cup Alfredo sauce</li>
